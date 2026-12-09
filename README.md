@@ -287,3 +287,9 @@ Two packages are copies of substrate code kept in step by hand, since only
 substrate's public `api/` and `pkg/` packages can be imported:
 `internal/credbundle` of substrate's `internal/credbundle`, and `internal/mtls`
 of the server credentials in `cmd/credential-provider/kubernetes-secrets`.
+
+## Community
+
+See the Agent Substrate [community information](https://github.com/agent-substrate/substrate#community).
+
+Participation in the Agent Substrate project is governed by the [CNCF Code of Conduct](https://github.com/cncf/foundation/blob/main/code-of-conduct.md)
